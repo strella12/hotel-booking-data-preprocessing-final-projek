@@ -1,0 +1,19 @@
+cek,status_sebelum,jumlah_salah_sebelum,keterangan_sebelum,status_sesudah,jumlah_salah_sesudah,keterangan_sesudah
+01. Kolom asli lengkap,PASS,0,32 kolom asli tersedia,PASS,0,32 kolom asli tersedia
+02. Kolom turunan lengkap,N/A,0,Belum berlaku pada data mentah,PASS,0,9 kolom turunan tersedia
+03. Tipe data sesuai,N/A,0,Pemeriksaan difokuskan pada data hasil preprocessing,PASS,0,Semua tipe data sesuai
+04. Nilai biner valid,PASS,0,0 nilai selain 0 dan 1,PASS,0,0 nilai selain 0 dan 1
+05. Angka tidak negatif,FAIL,1,{'adr': 1},PASS,0,Tidak ada nilai negatif
+06. Kategori valid,PASS,0,Semua kategori valid,PASS,0,Semua kategori valid
+07. Rentang tanggal valid,PASS,0,0 nilai di luar rentang,PASS,0,0 nilai di luar rentang
+08. Missing values,FAIL,129425,Total missing values: 129425,PASS,0,Total missing values: 0
+09. Baris duplikat,FAIL,31994,"31,994 baris duplikat",PASS,0,0 baris duplikat
+10. Minimal satu tamu,FAIL,180,180 reservasi tanpa tamu,PASS,0,0 reservasi tanpa tamu
+11. ADR sesuai batas,FAIL,1,"ADR maksimum: 5,400.00",PASS,0,ADR maksimum: 510.00
+12. Status pembatalan sesuai,PASS,0,0 baris tidak cocok,PASS,0,0 baris tidak cocok
+13. Total nights sesuai,N/A,0,Belum berlaku pada data mentah,PASS,0,0 baris tidak cocok
+14. Total guests sesuai,N/A,0,Belum berlaku pada data mentah,PASS,0,0 baris tidak cocok
+15. Perubahan kamar sesuai,N/A,0,Belum berlaku pada data mentah,PASS,0,0 baris tidak cocok
+16. Free stay sesuai,N/A,0,Belum berlaku pada data mentah,PASS,0,0 baris tidak cocok
+17. Estimated revenue sesuai,N/A,0,Belum berlaku pada data mentah,PASS,0,0 baris tidak cocok
+18. Fitur tanggal sesuai,N/A,0,Belum berlaku pada data mentah,PASS,0,0 nilai tidak cocok
